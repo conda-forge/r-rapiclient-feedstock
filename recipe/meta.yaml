@@ -1,4 +1,4 @@
-{% set version = "0.1.8" %}
+{% set version = "0.1.9" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/rapiclient_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/rapiclient/rapiclient_{{ version }}.tar.gz
-  sha256: 1ced6376de92f2d99bde91c94d87dd6e8fe76ee09e6cd4b0c87b48f5379b9faa
+  sha256: c8e47d5a7a24e2756fbdeaa1cce17f162572af3041f13417f95a42eb41904340
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
