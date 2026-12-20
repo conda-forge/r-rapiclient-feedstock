@@ -3,7 +3,7 @@
 
 package:
   name: r-rapiclient
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c8e47d5a7a24e2756fbdeaa1cce17f162572af3041f13417f95a42eb41904340
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
